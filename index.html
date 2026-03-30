@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Задание</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<form action="#"  class="form">
+			<h2 class="form__title">Contact Us</h2>
+			<div class="form__doubleinput">
+				<div class="form__group">
+					<p class="form__subtitle">First Name <span>*</span></p>
+					<input type="text" />
+				</div>
+				<div class="form__group">
+					<p class="form__subtitle">Last Name <span>*</span></p>
+					<input type="text" />
+				</div>
+			</div>
+			<div class="form__group">
+				<p class="form__subtitle">Email Address <span>*</span></p>
+				<input type="text" />
+			</div>
+			<div class="form__doubleinputradio">
+				<div class="form__group">
+					<p class="form__subtitle">Query Type <span>*</span></p>
+					<label for="sr">
+						<input type="radio" name="option" value="Support Request" id="sr" />
+						Support Request
+					</label>
+				</div>
+				<label for="ge">
+					<input type="radio" name="option" value="General Enquiry" id="ge" />
+					General Enquiry
+				</label>
+			</div>
+			<div class="form__group">
+				<p class="form__subtitle">Message <span>*</span></p>
+				<textarea name="textarea"></textarea>
+			</div>
+			<label class="form__checkbox">
+				<input type="checkbox" name="condition" />
+				I consent to being contacted by the team <span>*</span>
+			</label>
+            <button class="button">
+                Submit
+            </button>
+		</form>
+	</body>
+</html>
